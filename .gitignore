@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.vscode/
+*.egg-info/
+*.py[cod]
+runs/
+*.pt
+data/pet_bottles/data.yaml
+data/pet_bottles/source/annotations.json
+data/pet_bottles/images/**/*
+data/pet_bottles/labels/**/*
+!data/pet_bottles/images/**/.gitkeep
+!data/pet_bottles/labels/**/.gitkeep
